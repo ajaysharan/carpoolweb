@@ -3,7 +3,7 @@ import axios, { AxiosInstance, AxiosRequestConfig, AxiosError, AxiosResponse } f
 
 // Create Axios instance
 const axiosInstance: AxiosInstance = axios.create({
-  baseURL: import.meta.env.VITE_APP_API_URL || "http://localhost:3000/client/",
+  baseURL: import.meta.env.VITE_APP_API_URL || "https://carpoobackend.onrender.com/api-v1/",
   timeout: 10000,
 });
 
